@@ -52,7 +52,7 @@ TELEGRAM_WORKERS = int(os.getenv("TELEGRAM_WORKERS", "1"))
 
 START_PCT = 5.0
 START_VOLUME_SPIKE = 3.0
-START_MIN_VOLUME_STRENGTH = 1.5
+START_MIN_VOLUME_STRENGTH = 2
 
 FAKE_RECENT_MIN_USDT = 2000
 FAKE_RECENT_STRONG_USDT = 10000
@@ -453,14 +453,6 @@ def _process_mini(msg):
     # ========================================================
     if (
         abs(pct_15m) >= START_PCT
-        and vol_mult >= START_VOLUME_SPIKE
-        
-        # --- START PRE-FILTER (PRO GATE) ---
-        and volume_strength >= START_MIN_VOLUME_STRENGTH
-        
-        # --- FAKE SPIKE PROTECTION (RESTORED) ---
-        and recent_1m >= FAKE_RECENT_MIN_USDT
-        and (vol_mult <= 50 or recent_1m >= FAKE_RECENT_STRONG_USDT)
     ):
 
         snapshot = {
