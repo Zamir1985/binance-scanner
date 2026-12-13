@@ -50,7 +50,7 @@ TELEGRAM_WORKERS = int(os.getenv("TELEGRAM_WORKERS", "1"))
 # CONFIG
 # ============================================================
 
-START_PCT = 5.5
+START_PCT = 6.0
 START_VOLUME_SPIKE = 3.0
 START_MIN_VOLUME_STRENGTH = 2
 
