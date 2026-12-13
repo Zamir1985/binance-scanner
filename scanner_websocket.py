@@ -50,7 +50,7 @@ TELEGRAM_WORKERS = int(os.getenv("TELEGRAM_WORKERS", "1"))
 # CONFIG
 # ============================================================
 
-START_PCT = 6.0
+START_PCT = 5.5
 START_VOLUME_SPIKE = 3.0
 START_MIN_VOLUME_STRENGTH = 2
 
@@ -59,7 +59,7 @@ FAKE_RECENT_STRONG_USDT = 10000
 
 MIN24H = 3_000_000
 
-REENTRY_COOLDOWN = 900  # seconds (3 dəqiqə)
+REENTRY_COOLDOWN = 1800  # seconds (3 dəqiqə)
 
 LOOKBACK_MIN = 15
 SHORT_WINDOW = 5
